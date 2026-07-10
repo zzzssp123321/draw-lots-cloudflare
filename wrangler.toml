@@ -1,4 +1,4 @@
-name = "cloudflare-draw-lots"
+name = "draw-lots-cloudflare1"
 main = "src/worker.js"
 compatibility_date = "2026-07-10"
 
